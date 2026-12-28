@@ -125,6 +125,21 @@
     audio::-webkit-media-controls-timeline {
       background-color: transparent; /* Transparent timeline */
     }
+    .button:focus-visible {
+      outline: 3px solid white;
+      outline-offset: 3px;
+    }
+    .profile-photo {
+      max-width: 100%;
+      height: auto;
+      aspect-ratio: 1;
+      object-fit: cover;
+    }
+    .button { max-width: 100%; box-sizing: border-box; overflow-wrap: anywhere; }
+    @media (prefers-reduced-motion: reduce) {
+      .profile-photo, .button { transition: none; }
+      .profile-photo:hover { transform: none; }
+    }
   </style>
 </head>
 <body>
